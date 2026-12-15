@@ -1,16 +1,6 @@
-<div align="center">
-
-# Ibrahim Ahmed
-
-**Radiologic & Sonographic Technology Student | Tech Enthusiast**
-
-[![GitHub](https://img.shields.io/badge/GitHub-Ib8r-E1141A?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Ib8r)
-[![Instagram](https://img.shields.io/badge/Instagram-04._7-E1141A?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/04._7/)
-[![Facebook](https://img.shields.io/badge/Facebook-Ibr8m-E1141A?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/Ibr8m/)
-[![TikTok](https://img.shields.io/badge/TikTok-vrbi-E1141A?style=for-the-badge&logo=tiktok&logoColor=white)](https://www.tiktok.com/@vrbi)
-
-</div>
-
-<p align="center"><i>Learning · Creating · Improving — one commit at a time.</i></p>
-
-<!-- GitHub Actions replaces this README with the animated red pixel-card profile after the first successful run. -->
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/header-dark.svg"><img src="profile/cards/header-light.svg" alt="Ib8r profile header" width="100%"></picture></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/about-dark.svg"><img src="profile/cards/about-light.svg" alt="About me as a git log" width="100%"></picture></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img src="profile/cards/stats-light.svg" alt="GitHub stats" width="49%"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img src="profile/cards/languages-light.svg" alt="Top languages" width="49%"></picture></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img src="profile/cards/streak-light.svg" alt="Contribution streak" width="100%"></picture></p>
+<p align="center"><a href="https://github.com/Ib8r"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-0-dark.svg"><img src="profile/cards/link-0-light.svg" alt="GitHub" width="23%"></picture></a> <a href="https://www.instagram.com/04._7/"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-1-dark.svg"><img src="profile/cards/link-1-light.svg" alt="Instagram" width="23%"></picture></a> <a href="https://www.facebook.com/Ibr8m/"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-2-dark.svg"><img src="profile/cards/link-2-light.svg" alt="Facebook" width="23%"></picture></a> <a href="https://www.tiktok.com/@vrbi"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-3-dark.svg"><img src="profile/cards/link-3-light.svg" alt="TikTok" width="23%"></picture></a></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/footer-dark.svg"><img src="profile/cards/footer-light.svg" alt="git push origin main, everything up-to-date" width="100%"></picture></p>
