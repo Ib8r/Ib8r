@@ -1,0 +1,48 @@
+{
+  "username": "Ib8r",
+  "name": "Ibrahim Ahmed",
+  "role": "Radiologic & Sonographic Technology Student | Tech Enthusiast",
+  "location": "Iraq",
+  "about": [
+    {
+      "msg": "Studying Radiologic & Sonographic Technology",
+      "date": "2026"
+    },
+    {
+      "msg": "Exploring technology and digital tools",
+      "date": "2026"
+    },
+    {
+      "msg": "Building my GitHub presence",
+      "date": "NOW"
+    },
+    {
+      "msg": "Focused on learning and growth",
+      "date": "ONGOING"
+    }
+  ],
+  "stack": [],
+  "projects": [],
+  "links": [
+    {
+      "label": "GitHub",
+      "icon": "github",
+      "url": "https://github.com/Ib8r"
+    },
+    {
+      "label": "Instagram",
+      "icon": "instagram",
+      "url": "https://www.instagram.com/04._7/"
+    },
+    {
+      "label": "Facebook",
+      "icon": "facebook",
+      "url": "https://www.facebook.com/Ibr8m/"
+    },
+    {
+      "label": "TikTok",
+      "icon": "tiktok",
+      "url": "https://www.tiktok.com/@vrbi"
+    }
+  ]
+}
