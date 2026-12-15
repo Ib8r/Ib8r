@@ -21,7 +21,21 @@
       "date": "ONGOING"
     }
   ],
-  "stack": [],
+  "stack": [
+  "HTML",
+  "CSS",
+  "JavaScript",
+  "Python",
+  "React",
+  "Node.js",
+  "Git",
+  "GitHub",
+  "Markdown",
+  "JSON",
+  "SVG",
+  "GitHub Actions",
+  "npm"
+]
   "projects": [],
   "links": [
     {
