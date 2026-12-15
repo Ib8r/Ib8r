@@ -1,0 +1,13 @@
+{
+  "name": "github-profile-squares",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": { "fetch": "node profile/fetch.mjs", "render": "node profile/render.mjs" },
+  "dependencies": {
+    "@fontsource/jetbrains-mono": "5.1.1",
+    "sharp": "0.33.5",
+    "simple-icons": "13.21.0",
+    "subset-font": "2.4.0"
+  }
+}
